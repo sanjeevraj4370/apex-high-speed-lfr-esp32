@@ -7,7 +7,7 @@
 
 A **160 g** autonomous high-speed line follower robot built with an **ESP32 (38-pin)**, **TB6612FNG** motor driver, **6V 1000 RPM N20 motors** (overvolted on a 2S 7.4V LiPo), **25×25 mm Polyurethane (PU) wheels**, and an **8-channel ARC8 curved analog IR sensor array**.
 
-> 📸 *Photos and track test videos coming soon in `media/`.*
+> 📸 Preview unavailable
 
 ---
 
